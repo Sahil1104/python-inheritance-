@@ -1,0 +1,21 @@
+2. Multilevel Inheritance (Grandparent → Parent → Child)
+
+LivingBeing → Animal → Dog
+
+LivingBeing → attributes: species
+
+Animal → attributes: diet
+
+Dog → attributes: breed
+
+Methods: breathe(), eat(), bark().
+
+Device → Phone → Smartphone
+
+Device → attributes: brand
+
+Phone → attributes: sim_type
+
+Smartphone → attributes: os
+
+Methods: power_on(), call(), browse_internet().

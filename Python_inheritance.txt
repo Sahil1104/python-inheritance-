@@ -1,0 +1,61 @@
+🔹 1. Single-Level Inheritance (Parent → Child)
+
+Person → Student
+
+Person → attributes: name, age
+
+Student → attributes: student_id, course
+
+Methods: display details of the student.
+
+Employee → Manager
+
+Employee → attributes: name, salary
+
+Manager → attributes: department
+
+Methods: work() for Employee, manage() for Manager.
+
+🔹 2. Multilevel Inheritance (Grandparent → Parent → Child)
+
+LivingBeing → Animal → Dog
+
+LivingBeing → attributes: species
+
+Animal → attributes: diet
+
+Dog → attributes: breed
+
+Methods: breathe(), eat(), bark().
+
+Device → Phone → Smartphone
+
+Device → attributes: brand
+
+Phone → attributes: sim_type
+
+Smartphone → attributes: os
+
+Methods: power_on(), call(), browse_internet().
+
+🔹 3. Multiple Inheritance (Child inherits from 2+ parents)
+
+Teacher + Writer → Author
+
+Teacher → attributes: subject
+
+Writer → attributes: writing_style
+
+Author → attributes: book_title
+
+Methods: teach(), write(), publish_book().
+
+Musician + Singer → Performer
+
+Musician → attributes: instrument
+
+Singer → attributes: genre
+
+Performer → attributes: stage_name
+
+Methods: play_music(), sing_song(), perform_show().
